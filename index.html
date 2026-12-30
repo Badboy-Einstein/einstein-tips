@@ -1,39 +1,77 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Einstein Football Tips — Goal Predictions, Honest Record</title>
 <meta name="description" content="Einstein Football Tips: considered football goal predictions — over/under, both teams to score and team goals — with a fully logged, honest results record. 18+ only.">
 <style>
-*{box-sizing:border-box}body{margin:0;background:#0a0a0a;color:#f5f0dc;font-family:Georgia,'Times New Roman',serif}
-header{padding:16px 14px 10px;text-align:center}
-.badge{display:inline-block;border:1px solid #f2c200;color:#f2c200;padding:2px 12px;border-radius:999px;font-size:13px;letter-spacing:2px}
-h1{margin:8px 0 4px;font-size:clamp(26px,7vw,40px);color:#fff;animation:rise .8s ease both,glow 3.5s ease-in-out infinite}
-h1 span{color:#f2c200}.tag{font-style:italic;color:#d8cf9f;font-size:clamp(16px,4.5vw,21px)}
-.ticker{background:#f2c200;color:#0a0a0a;font-weight:bold;padding:9px 0;letter-spacing:1px;font-size:14px;overflow:hidden;white-space:normal;word-break:break-word}
-.ticker span{display:inline-block;padding-left:100%;animation:tickerMove 24s linear infinite}
+:root{--gold:#f2c200;--gold-soft:#d8cf9f;--ink:#0a0a0a;--panel:#141414;--line:#2b2b2b;--text:#f5f0dc;--muted:#efe8cc;--green:#37d67a;--red:#ff5a5a}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--ink);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.55}
+a{color:var(--gold)}
+/* Header — compact */
+header{text-align:center;padding:20px 16px 14px}
+.badge{display:inline-block;border:1px solid var(--gold);color:var(--gold);border-radius:999px;padding:2px 11px;font-size:11px;font-weight:700;letter-spacing:2.5px}
+h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(27px,7.5vw,42px);line-height:1.12;letter-spacing:.5px;color:#fff;margin:10px 0 5px;animation:rise .7s ease both,glow 4s ease-in-out infinite}
+h1 span{color:var(--gold)}
+.tag{font-family:Georgia,"Times New Roman",serif;font-style:italic;color:var(--gold-soft);font-size:clamp(15px,4vw,18px);margin:0}
+/* Ticker */
+.ticker{background:var(--gold);color:var(--ink);overflow:hidden;white-space:nowrap;font-weight:700;font-size:12.5px;letter-spacing:1.2px;padding:7px 0}
+.ticker-track{display:inline-block;animation:tickerMove 26s linear infinite;will-change:transform}
+.ticker-track span{padding-right:12px}
 @keyframes tickerMove{from{transform:translateX(0)}to{transform:translateX(-50%)}}
-@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
-@keyframes glow{0%,100%{text-shadow:0 0 0 rgba(242,194,0,0)}50%{text-shadow:0 0 22px rgba(242,194,0,.55)}}
-nav{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;padding:16px 10px 4px}
-nav button{background:none;border:1px solid #444;color:#f5f0dc;padding:10px 18px;border-radius:999px;font-family:inherit;font-size:15px;letter-spacing:1px;cursor:pointer;transition:all .2s}
-nav button.active{background:#f2c200;color:#0a0a0a;border-color:#f2c200;font-weight:bold}
-main{max-width:860px;margin:0 auto;padding:22px 18px 44px}
-section{display:none;animation:rise .5s ease both}section.active{display:block}
-.lead{font-size:18px;line-height:1.65;color:#efe8cc;text-align:center;max-width:640px;margin:0 auto}
-.score{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin:26px 0 6px}
-.card{border:1px solid #f2c200;border-radius:12px;padding:16px 22px;min-width:150px;background:#141414;text-align:center;transition:transform .25s,box-shadow .25s}
-.card:hover{transform:translateY(-4px);box-shadow:0 10px 28px rgba(242,194,0,.18)}
-.card b{display:block;font-size:30px;color:#f2c200}.card small{letter-spacing:2px;text-transform:uppercase;color:#d8cf9f}
-h2{color:#f2c200;text-align:center;font-size:26px}
-.btn{display:inline-block;background:#f2c200;color:#0a0a0a;font-weight:bold;text-decoration:none;padding:14px 28px;border-radius:999px;letter-spacing:1px}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+@keyframes glow{0%,100%{text-shadow:0 0 0 rgba(242,194,0,0)}50%{text-shadow:0 0 20px rgba(242,194,0,.45)}}
+/* Tabs */
+nav{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;padding:16px 12px 2px}
+nav button{background:transparent;border:1px solid #454545;color:var(--text);border-radius:999px;padding:8px 16px;font:inherit;font-size:14px;letter-spacing:.4px;cursor:pointer;transition:background .2s,border-color .2s,color .2s}
+nav button:hover{border-color:var(--gold)}
+nav button.active{background:var(--gold);border-color:var(--gold);color:var(--ink);font-weight:700}
+main{max-width:880px;margin:0 auto;padding:18px 16px 40px}
+section{display:none;animation:rise .45s ease both}
+section.active{display:block}
+.lead{max-width:640px;margin:6px auto 0;text-align:center;font-size:16.5px;color:var(--muted)}
+h2{font-family:Georgia,"Times New Roman",serif;color:var(--gold);font-size:23px;text-align:center;margin:34px 0 6px}
+.sub{text-align:center;color:var(--gold-soft);margin:0 0 14px;font-size:14.5px}
+/* Scoreboard */
+.score{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;max-width:720px;margin:22px auto 4px}
+.card{background:var(--panel);border:1px solid rgba(242,194,0,.55);border-radius:12px;padding:14px 8px 12px;text-align:center;transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-3px);box-shadow:0 10px 26px rgba(242,194,0,.16)}
+.card b{display:block;font-family:Georgia,"Times New Roman",serif;font-size:27px;line-height:1.15;color:var(--gold)}
+.card small{display:block;margin-top:4px;font-size:10.5px;letter-spacing:1.8px;text-transform:uppercase;color:var(--gold-soft)}
+@media (max-width:560px){.score{grid-template-columns:repeat(2,1fr)}}
+/* Results table — fits phone width, no sideways scroll */
+.table-wrap{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#101010}
+table{width:100%;table-layout:fixed;border-collapse:collapse;font-size:13.5px}
+col.c1{width:9%}col.c2{width:37%}col.c3{width:34%}col.c4{width:10%}col.c5{width:10%}
+th{background:var(--gold);color:var(--ink);text-align:left;font-size:12px;letter-spacing:.8px;text-transform:uppercase;padding:8px 7px}
+td{padding:7px;border-top:1px solid #242424;vertical-align:middle;overflow-wrap:break-word}
+tbody tr:nth-child(even){background:#151515}
+tbody tr:hover{background:#1c1a10}
+.c-mark{text-align:center}
+.c-num{text-align:center;white-space:nowrap}
+.mark{font-size:16px;font-weight:800}
+.mark.won{color:var(--green)}
+.mark.lost{color:var(--red)}
 .center{text-align:center}
-a{color:#f2c200}
-footer{border-top:1px solid #333;padding:24px 18px 36px;text-align:center;color:#bdb38a;font-size:14px;line-height:1.8}
+.btn{display:inline-block;background:var(--gold);color:var(--ink);font-weight:700;text-decoration:none;border-radius:999px;padding:13px 28px;letter-spacing:.5px;margin-top:20px;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 22px rgba(242,194,0,.25)}
+.prose{max-width:640px;margin:0 auto;font-size:16px;color:var(--muted)}
+.prose p{margin:0 0 14px}
+footer{border-top:1px solid var(--line);padding:22px 18px 34px;text-align:center;color:#bdb38a;font-size:13.5px;line-height:1.75}
+footer p{max-width:720px;margin:0 auto 8px}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
-td{padding:8px 10px;border-top:1px solid #2a2a2a;font-size:14px;line-height:1.4}th{padding:9px 10px!important;font-size:14px}</style></head><body>
-<header><span class="badge">18+ ONLY</span>
+</style>
+</head>
+<body>
+<header>
+<span class="badge">18+ ONLY</span>
 <h1>EINSTEIN <span>FOOTBALL TIPS</span></h1>
-<div class="tag">Considered picks. An honest record.</div></header>
-<div class="ticker"><span>GOAL PREDICTIONS ONLY &middot; OVER / UNDER &middot; BOTH TEAMS TO SCORE &middot; TEAM GOALS &middot; CONSIDERED PICKS. AN HONEST RECORD. &middot; GOAL PREDICTIONS ONLY &middot; OVER / UNDER &middot; BOTH TEAMS TO SCORE &middot; TEAM GOALS &middot; CONSIDERED PICKS. AN HONEST RECORD. &middot;</span></div>
+<p class="tag">Considered picks. An honest record.</p>
+</header>
+<div class="ticker" aria-hidden="true"><div class="ticker-track"><span>GOAL PREDICTIONS ONLY &middot; OVER / UNDER &middot; BOTH TEAMS TO SCORE &middot; TEAM GOALS &middot; CONSIDERED PICKS. AN HONEST RECORD. &middot;</span><span>GOAL PREDICTIONS ONLY &middot; OVER / UNDER &middot; BOTH TEAMS TO SCORE &middot; TEAM GOALS &middot; CONSIDERED PICKS. AN HONEST RECORD. &middot;</span></div></div>
 <nav>
 <button class="active" data-tab="home">Home</button>
 <button data-tab="today">Today&rsquo;s Picks</button>
@@ -49,22 +87,41 @@ td{padding:8px 10px;border-top:1px solid #2a2a2a;font-size:14px;line-height:1.4}
 <div class="card"><b>-6.68</b><small>Units (1 per pick)</small></div>
 <div class="card"><b>-27.83%</b><small>ROI</small></div>
 </div>
-<h2>Yesterday&rsquo;s Results — 29 December</h2>
-<p class="lead">6 won, 6 lost.</p>
-<div style="overflow-x:hidden;border:1px solid #333;border-radius:10px;margin-top:16px">
-<table style="width:100%;table-layout:fixed;border-collapse:collapse;min-width:0;width:100%;background:#111">
-<thead><tr><th style="background:#f2c200;color:#0a0a0a;text-align:left;padding:10px 12px">Result</th><th style="background:#f2c200;color:#0a0a0a;text-align:left;padding:10px 12px">Match</th><th style="background:#f2c200;color:#0a0a0a;text-align:left;padding:10px 12px">Prediction</th><th style="background:#f2c200;color:#0a0a0a;text-align:left;padding:10px 12px">Odds</th><th style="background:#f2c200;color:#0a0a0a;text-align:left;padding:10px 12px">Score</th></tr></thead>
-<tbody><tr><td><span style="color:#ff5a5a;font-weight:bold">&#10007;</span></td><td>Wrexham vs Blackburn Rovers</td><td>Over 1.5 goals</td><td>1.31</td><td>0-1</td></tr><tr><td><span style="color:#37d67a;font-weight:bold">&#10003;</span></td><td>Millwall vs Portsmouth</td><td>Millwall Over 0.5 team goals</td><td>1.26</td><td>4-2</td></tr><tr><td><span style="color:#37d67a;font-weight:bold">&#10003;</span></td><td>Swansea City vs QPR</td><td>Swansea Over 0.5 team goals</td><td>1.20</td><td>2-2</td></tr><tr><td><span style="color:#37d67a;font-weight:bold">&#10003;</span></td><td>West Brom vs Preston</td><td>Over 1.5 goals</td><td>1.24</td><td>0-6</td></tr><tr><td><span style="color:#ff5a5a;font-weight:bold">&#10007;</span></td><td>Norwich City vs Charlton Athletic</td><td>Over 1.5 goals</td><td>1.17</td><td>1-0</td></tr><tr><td><span style="color:#ff5a5a;font-weight:bold">&#10007;</span></td><td>Watford vs Wolves</td><td>Over 1.5 goals</td><td>1.20</td><td>0-0</td></tr><tr><td><span style="color:#37d67a;font-weight:bold">&#10003;</span></td><td>Bristol City vs Stoke City</td><td>Stoke Over 0.5 team goals</td><td>1.30</td><td>0-3</td></tr><tr><td><span style="color:#ff5a5a;font-weight:bold">&#10007;</span></td><td>Hull City vs Leeds United</td><td>Hull City Over 0.5 team goals</td><td>1.57</td><td>0-5</td></tr><tr><td><span style="color:#37d67a;font-weight:bold">&#10003;</span></td><td>Tottenham vs Brighton</td><td>Brighton Over 0.5 team goals</td><td>1.26</td><td>1-1</td></tr><tr><td><span style="color:#ff5a5a;font-weight:bold">&#10007;</span></td><td>Southampton vs West Ham</td><td>Southampton Over 0.5 team goals</td><td>1.23</td><td>0-3</td></tr><tr><td><span style="color:#ff5a5a;font-weight:bold">&#10007;</span></td><td>Everton vs Manchester City</td><td>Man City Over 1.5 team goals</td><td>1.58</td><td>0-0</td></tr><tr><td><span style="color:#37d67a;font-weight:bold">&#10003;</span></td><td>Benfica vs Sporting CP</td><td>Sporting Over 0.5 team goals</td><td>1.41</td><td>3-1</td></tr></tbody></table></div>
-<p class="center" style="margin-top:22px"><a class="btn" href="previous.html">More Previous Records</a></p>
+<h2>Yesterday&rsquo;s Results</h2>
+<p class="sub">29 December 2026 &middot; 6 won, 6 lost</p>
+<div class="table-wrap">
+<table>
+<colgroup><col class="c1"><col class="c2"><col class="c3"><col class="c4"><col class="c5"></colgroup>
+<thead><tr><th class="c-mark" aria-label="Result"></th><th>Match</th><th>Prediction</th><th class="c-num">Odds</th><th class="c-num">Score</th></tr></thead>
+<tbody>
+<tr><td class="c-mark"><span class="mark lost" aria-label="lost">&#10007;</span></td><td>Wrexham vs Blackburn Rovers</td><td>Over 1.5 goals</td><td class="c-num">1.31</td><td class="c-num">0-1</td></tr>
+<tr><td class="c-mark"><span class="mark won" aria-label="won">&#10003;</span></td><td>Millwall vs Portsmouth</td><td>Millwall Over 0.5 team goals</td><td class="c-num">1.26</td><td class="c-num">4-2</td></tr>
+<tr><td class="c-mark"><span class="mark won" aria-label="won">&#10003;</span></td><td>Swansea City vs QPR</td><td>Swansea Over 0.5 team goals</td><td class="c-num">1.20</td><td class="c-num">2-2</td></tr>
+<tr><td class="c-mark"><span class="mark won" aria-label="won">&#10003;</span></td><td>West Brom vs Preston</td><td>Over 1.5 goals</td><td class="c-num">1.24</td><td class="c-num">0-6</td></tr>
+<tr><td class="c-mark"><span class="mark lost" aria-label="lost">&#10007;</span></td><td>Norwich City vs Charlton Athletic</td><td>Over 1.5 goals</td><td class="c-num">1.17</td><td class="c-num">1-0</td></tr>
+<tr><td class="c-mark"><span class="mark lost" aria-label="lost">&#10007;</span></td><td>Watford vs Wolves</td><td>Over 1.5 goals</td><td class="c-num">1.20</td><td class="c-num">0-0</td></tr>
+<tr><td class="c-mark"><span class="mark won" aria-label="won">&#10003;</span></td><td>Bristol City vs Stoke City</td><td>Stoke Over 0.5 team goals</td><td class="c-num">1.30</td><td class="c-num">0-3</td></tr>
+<tr><td class="c-mark"><span class="mark lost" aria-label="lost">&#10007;</span></td><td>Hull City vs Leeds United</td><td>Hull City Over 0.5 team goals</td><td class="c-num">1.57</td><td class="c-num">0-5</td></tr>
+<tr><td class="c-mark"><span class="mark won" aria-label="won">&#10003;</span></td><td>Tottenham vs Brighton</td><td>Brighton Over 0.5 team goals</td><td class="c-num">1.26</td><td class="c-num">1-1</td></tr>
+<tr><td class="c-mark"><span class="mark lost" aria-label="lost">&#10007;</span></td><td>Southampton vs West Ham</td><td>Southampton Over 0.5 team goals</td><td class="c-num">1.23</td><td class="c-num">0-3</td></tr>
+<tr><td class="c-mark"><span class="mark lost" aria-label="lost">&#10007;</span></td><td>Everton vs Manchester City</td><td>Man City Over 1.5 team goals</td><td class="c-num">1.58</td><td class="c-num">0-0</td></tr>
+<tr><td class="c-mark"><span class="mark won" aria-label="won">&#10003;</span></td><td>Benfica vs Sporting CP</td><td>Sporting Over 0.5 team goals</td><td class="c-num">1.41</td><td class="c-num">3-1</td></tr>
+</tbody>
+</table>
+</div>
+<p class="center"><a class="btn" href="previous.html">More Previous Records</a></p>
 </section>
 <section id="today">
 <h2>Today&rsquo;s Picks</h2>
-<p class="lead">Today&rsquo;s goal card is being prepared — every leg checked against form, home and away splits, team news and risk before publication.</p>
+<p class="lead">Today&rsquo;s goal card is being prepared — every leg checked against form, home and away splits, team news and risk before publication. Goal predictions only: over/under, both teams to score, team goals.</p>
 </section>
-
 <section id="how">
 <h2>How We Pick</h2>
-<p class="lead">Statistics first: form, home and away splits, scoring and conceding records, team news. Every leg is risk-checked, including the short-priced ones. Only picks backed by the numbers are published. Wins and losses stay on the record — nothing is deleted to make it look better. Results are settled from real scores, never guessed.</p>
+<div class="prose">
+<p>Statistics first: form, home and away splits, scoring and conceding records, and team news are checked before any pick is made. Team names alone never decide a pick.</p>
+<p>Every leg is risk-checked, including the short-priced ones — a low price is not proof. Only picks backed by the numbers are published.</p>
+<p>Wins and losses stay on the record with scorelines, odds and units. Nothing is deleted to make the record look better, and results are settled from real scores, never guessed.</p>
+</div>
 </section>
 <section id="terms">
 <h2>Terms</h2>
@@ -73,14 +130,19 @@ td{padding:8px 10px;border-top:1px solid #2a2a2a;font-size:14px;line-height:1.4}
 </section>
 </main>
 <footer>
-<strong style="color:#f2c200">Disclaimer:</strong> 18+ only. Predictions are opinions based on form and statistics — not guarantees, not financial advice, and not a promise of profit. Never bet money you cannot afford to lose.<br>
-<em>Affiliate disclosure: no bookmaker links are live yet. If affiliate links are added later, they will be labelled as ads.</em><br>
-<a href="terms.html">Terms &amp; Conditions</a> &middot; <a href="https://www.instagram.com/badboy_einstein/" target="_blank" rel="noopener">Contact: Instagram @badboy_einstein</a>
+<p><strong style="color:var(--gold)">Disclaimer:</strong> 18+ only. Predictions are opinions based on form and statistics — not guarantees, not financial advice, and not a promise of profit. Einstein Football Tips does not take bets or payments and is not a bookmaker. Never bet money you cannot afford to lose, and only gamble where it is legal for you. If gambling stops being fun, stop and seek help from a local support organisation.</p>
+<p><em>Affiliate disclosure: no bookmaker links are live yet. If affiliate links are added later, they will be labelled as ads.</em></p>
+<p><a href="terms.html">Terms &amp; Conditions</a> &middot; <a href="https://www.instagram.com/badboy_einstein/" target="_blank" rel="noopener">Contact: Instagram @badboy_einstein</a></p>
 </footer>
 <script>
-document.querySelectorAll('nav button').forEach(function(b){b.addEventListener('click',function(){
-document.querySelectorAll('nav button').forEach(function(x){x.classList.remove('active')});
-document.querySelectorAll('section').forEach(function(x){x.classList.remove('active')});
-b.classList.add('active');document.getElementById(b.dataset.tab).classList.add('active');});});
+document.querySelectorAll('nav button').forEach(function (b) {
+  b.addEventListener('click', function () {
+    document.querySelectorAll('nav button').forEach(function (x) { x.classList.remove('active'); });
+    document.querySelectorAll('section').forEach(function (x) { x.classList.remove('active'); });
+    b.classList.add('active');
+    document.getElementById(b.dataset.tab).classList.add('active');
+  });
+});
 </script>
-</body></html>
+</body>
+</html>

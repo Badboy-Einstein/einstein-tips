@@ -59,6 +59,17 @@ tbody tr:hover{background:#1c1a10}
 .btn:hover{transform:translateY(-2px);box-shadow:0 8px 22px rgba(242,194,0,.25)}
 .prose{max-width:640px;margin:0 auto;font-size:16px;color:var(--muted)}
 .prose p{margin:0 0 14px}
+
+/* Why These Picks — explanation cards */
+.pick-cards{max-width:640px;margin:18px auto 0;display:grid;gap:16px}
+.pick-card{background:var(--panel);border:1px solid rgba(242,194,0,.4);border-left:4px solid var(--gold);border-radius:12px;padding:18px 20px;transition:transform .25s,box-shadow .25s}
+.pick-card:hover{transform:translateY(-3px);box-shadow:0 10px 26px rgba(242,194,0,.14)}
+.pick-card h3{font-family:Georgia,"Times New Roman",serif;color:#fff;font-size:18px;line-height:1.35;margin:0 0 8px}
+.pick-card h3 span{color:var(--gold)}
+.pick-card p{margin:0 0 10px;font-size:15.5px;color:var(--muted)}
+.pick-card .risk{margin:0;font-size:14.5px;color:var(--gold-soft)}
+.pick-card .risk strong{color:var(--gold);letter-spacing:.5px;text-transform:uppercase;font-size:12px}
+.pick-note{max-width:640px;margin:20px auto 0;text-align:center;font-size:14.5px;color:var(--gold-soft);font-style:italic}
 footer{border-top:1px solid var(--line);padding:22px 18px 34px;text-align:center;color:#bdb38a;font-size:13.5px;line-height:1.75}
 footer p{max-width:720px;margin:0 auto 8px}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
@@ -130,19 +141,19 @@ footer p{max-width:720px;margin:0 auto 8px}
 </table>
 </div>
 <h2>Why These Picks</h2>
-<div class="prose">
-<p><strong>Newcastle vs Nottingham Forest — Over 1.5 goals.</strong> Forest concede on the road and Newcastle attack freely at home. Risk: A controlled 1-0.</p>
-<p><strong>Coventry City vs Brentford — Over 1.5 goals.</strong> Coventry leak goals at home; Brentford carry the scoring threat. Risk: Coventry's depleted attack leaves Brentford needing two.</p>
-<p><strong>Fulham vs Arsenal — Over 1.5 goals.</strong> Arsenal's attack against a Fulham side that must open up at home. Risk: Fulham have blanked three straight; Arsenal may need both goals.</p>
-<p><strong>Man Utd vs Sunderland — Over 1.5 goals.</strong> United games open up at Old Trafford and Sunderland can score. Risk: A tight 1-0.</p>
-<p><strong>Crystal Palace vs Bournemouth — Over 1.5 goals.</strong> Palace concede at home and Bournemouth score on the road. Risk: Palace are missing Mateta and Sarr; a 0-1 or 1-0.</p>
-<p><strong>Rangers vs Dundee — Rangers Over 1.5 team goals.</strong> Rangers score freely at home against Dundee. Risk: A flat 1-0 home win.</p>
-<p><strong>St Johnstone vs Hearts — Hearts Over 1.5 team goals.</strong> Hearts are the league's top scorers, 51 goals in 19. Risk: St Johnstone keep it controlled; Hearts win 1-0 or draw 1-1.</p>
-<p><strong>Dundee United vs Celtic — Celtic Over 1.5 team goals.</strong> Celtic scoring twice is their normal level; Dundee United concede at home. Risk: A tight first hour and a late 1-0.</p>
-<p><strong>Aston Villa vs Liverpool — Aston Villa Over 0.5 team goals.</strong> Villa score at home and Liverpool concede. Risk: Liverpool keep a clean sheet.</p>
-<p><strong>Ipswich Town vs Chelsea — Chelsea Over 1.5 team goals.</strong> Ipswich are bottom, winless in 11, 11 conceded in five; Chelsea scored 11 in five. Risk: Joao Pedro doubtful; Chelsea manage only one.</p>
-<p>Predictions are opinions based on form and statistics — not guarantees. Never bet money you cannot afford to lose.</p>
+<div class="pick-cards">
+<article class="pick-card"><h3>Newcastle vs Nottingham Forest <span>— Over 1.5 goals</span></h3><p>Forest concede on the road and Newcastle attack freely at home.</p><p class="risk"><strong>Risk:</strong> A controlled 1-0.</p></article>
+<article class="pick-card"><h3>Coventry City vs Brentford <span>— Over 1.5 goals</span></h3><p>Coventry leak goals at home; Brentford carry the scoring threat.</p><p class="risk"><strong>Risk:</strong> Coventry's depleted attack leaves Brentford needing two.</p></article>
+<article class="pick-card"><h3>Fulham vs Arsenal <span>— Over 1.5 goals</span></h3><p>Arsenal's attack against a Fulham side that must open up at home.</p><p class="risk"><strong>Risk:</strong> Fulham have blanked three straight; Arsenal may need both goals.</p></article>
+<article class="pick-card"><h3>Man Utd vs Sunderland <span>— Over 1.5 goals</span></h3><p>United games open up at Old Trafford and Sunderland can score.</p><p class="risk"><strong>Risk:</strong> A tight 1-0.</p></article>
+<article class="pick-card"><h3>Crystal Palace vs Bournemouth <span>— Over 1.5 goals</span></h3><p>Palace concede at home and Bournemouth score on the road.</p><p class="risk"><strong>Risk:</strong> Palace are missing Mateta and Sarr; a 0-1 or 1-0.</p></article>
+<article class="pick-card"><h3>Rangers vs Dundee <span>— Rangers Over 1.5 team goals</span></h3><p>Rangers score freely at home against Dundee.</p><p class="risk"><strong>Risk:</strong> A flat 1-0 home win.</p></article>
+<article class="pick-card"><h3>St Johnstone vs Hearts <span>— Hearts Over 1.5 team goals</span></h3><p>Hearts are the league's top scorers, 51 goals in 19.</p><p class="risk"><strong>Risk:</strong> St Johnstone keep it controlled; Hearts win 1-0 or draw 1-1.</p></article>
+<article class="pick-card"><h3>Dundee United vs Celtic <span>— Celtic Over 1.5 team goals</span></h3><p>Celtic scoring twice is their normal level; Dundee United concede at home.</p><p class="risk"><strong>Risk:</strong> A tight first hour and a late 1-0.</p></article>
+<article class="pick-card"><h3>Aston Villa vs Liverpool <span>— Aston Villa Over 0.5 team goals</span></h3><p>Villa score at home and Liverpool concede.</p><p class="risk"><strong>Risk:</strong> Liverpool keep a clean sheet.</p></article>
+<article class="pick-card"><h3>Ipswich Town vs Chelsea <span>— Chelsea Over 1.5 team goals</span></h3><p>Ipswich are bottom, winless in 11, 11 conceded in five; Chelsea scored 11 in five.</p><p class="risk"><strong>Risk:</strong> Joao Pedro doubtful; Chelsea manage only one.</p></article>
 </div>
+<p class="pick-note">Predictions are opinions based on form and statistics — not guarantees. Never bet money you cannot afford to lose.</p>
 </section>
 <section id="how">
 <h2>How We Pick</h2>

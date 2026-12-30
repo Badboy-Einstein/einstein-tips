@@ -4,59 +4,81 @@
 <meta name="description" content="Einstein Football Tips: considered football goal predictions — over/under, both teams to score and team goals — with a fully logged, honest results record. 18+ only.">
 <style>
 *{box-sizing:border-box}body{margin:0;background:#0a0a0a;color:#f5f0dc;font-family:Georgia,'Times New Roman',serif}
-header{border-bottom:3px solid #f2c200;padding:28px 20px 20px;text-align:center}
-.badge{display:inline-block;border:1px solid #f2c200;color:#f2c200;padding:2px 10px;border-radius:999px;font-size:13px;letter-spacing:2px}
-h1{margin:14px 0 6px;font-size:clamp(34px,8vw,58px);letter-spacing:1px;color:#fff}
-h1 span{color:#f2c200}.tag{font-style:italic;color:#d8cf9f;font-size:clamp(16px,4vw,21px)}
-.ticker{background:#f2c200;color:#0a0a0a;font-weight:bold;text-align:center;padding:8px 12px;letter-spacing:1px;font-size:14px}
-main{max-width:960px;margin:0 auto;padding:24px 16px 40px}
-.score{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin:18px 0 8px}
-.card{border:1px solid #f2c200;border-radius:12px;padding:16px 22px;text-align:center;min-width:150px;background:#141414}
-.card b{display:block;font-size:30px;color:#f2c200}.card small{letter-spacing:2px;text-transform:uppercase;color:#d8cf9f}
-p.lead{text-align:center;font-size:18px;line-height:1.6;color:#efe8cc}
-h2{color:#f2c200;margin:34px 0 10px;font-size:24px}
-.wrap{overflow-x:auto;border:1px solid #333;border-radius:10px}
-table{width:100%;border-collapse:collapse;min-width:640px;background:#111}
-th{background:#f2c200;color:#0a0a0a;text-align:left;padding:10px 12px;letter-spacing:1px}
-td{padding:10px 12px;border-top:1px solid #2a2a2a}
-.won{color:#37d67a;font-weight:bold}.lost{color:#ff5a5a;font-weight:bold}
-footer{border-top:1px solid #333;padding:22px 16px 34px;text-align:center;color:#bdb38a;font-size:14px;line-height:1.7}
-a{color:#f2c200}
-
+header{padding:30px 18px 18px;text-align:center}
+.badge{display:inline-block;border:1px solid #f2c200;color:#f2c200;padding:2px 12px;border-radius:999px;font-size:13px;letter-spacing:2px}
+h1{margin:14px 0 6px;font-size:clamp(34px,9vw,56px);color:#fff;animation:rise .8s ease both,glow 3.5s ease-in-out infinite}
+h1 span{color:#f2c200}.tag{font-style:italic;color:#d8cf9f;font-size:clamp(16px,4.5vw,21px)}
+.ticker{background:#f2c200;color:#0a0a0a;font-weight:bold;padding:9px 0;letter-spacing:1px;font-size:14px;overflow:hidden;white-space:nowrap}
+.ticker span{display:inline-block;padding-left:100%;animation:tickerMove 24s linear infinite}
 @keyframes tickerMove{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 @keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
 @keyframes glow{0%,100%{text-shadow:0 0 0 rgba(242,194,0,0)}50%{text-shadow:0 0 22px rgba(242,194,0,.55)}}
-.ticker{overflow:hidden;white-space:nowrap}
-.ticker span{display:inline-block;padding-left:100%;animation:tickerMove 22s linear infinite}
-h1{animation:rise .8s ease both,glow 3.5s ease-in-out infinite}
-.tag{animation:rise .8s .15s ease both}
-.card{animation:rise .7s ease both;transition:transform .25s ease,box-shadow .25s ease}
+nav{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;padding:16px 10px 4px}
+nav button{background:none;border:1px solid #444;color:#f5f0dc;padding:10px 18px;border-radius:999px;font-family:inherit;font-size:15px;letter-spacing:1px;cursor:pointer;transition:all .2s}
+nav button.active{background:#f2c200;color:#0a0a0a;border-color:#f2c200;font-weight:bold}
+main{max-width:860px;margin:0 auto;padding:22px 18px 44px}
+section{display:none;animation:rise .5s ease both}section.active{display:block}
+.lead{font-size:18px;line-height:1.65;color:#efe8cc;text-align:center;max-width:640px;margin:0 auto}
+.score{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin:26px 0 6px}
+.card{border:1px solid #f2c200;border-radius:12px;padding:16px 22px;min-width:150px;background:#141414;text-align:center;transition:transform .25s,box-shadow .25s}
 .card:hover{transform:translateY(-4px);box-shadow:0 10px 28px rgba(242,194,0,.18)}
-main>*{animation:rise .7s ease both}
-tr{transition:background .2s ease}tbody tr:hover{background:#1c1a10}
+.card b{display:block;font-size:30px;color:#f2c200}.card small{letter-spacing:2px;text-transform:uppercase;color:#d8cf9f}
+h2{color:#f2c200;text-align:center;font-size:26px}
+.btn{display:inline-block;background:#f2c200;color:#0a0a0a;font-weight:bold;text-decoration:none;padding:14px 28px;border-radius:999px;letter-spacing:1px}
+.center{text-align:center}
+a{color:#f2c200}
+footer{border-top:1px solid #333;padding:24px 18px 36px;text-align:center;color:#bdb38a;font-size:14px;line-height:1.8}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style></head><body>
-<header><span class="badge">18+ ONLY</span><h1>EINSTEIN <span>FOOTBALL TIPS</span></h1>
+<header><span class="badge">18+ ONLY</span>
+<h1>EINSTEIN <span>FOOTBALL TIPS</span></h1>
 <div class="tag">Considered picks. An honest record.</div></header>
 <div class="ticker"><span>GOAL PREDICTIONS ONLY &middot; OVER / UNDER &middot; BOTH TEAMS TO SCORE &middot; TEAM GOALS &middot; CONSIDERED PICKS. AN HONEST RECORD. &middot; GOAL PREDICTIONS ONLY &middot; OVER / UNDER &middot; BOTH TEAMS TO SCORE &middot; TEAM GOALS &middot; CONSIDERED PICKS. AN HONEST RECORD. &middot;</span></div>
-<nav style="display:flex;gap:18px;justify-content:center;flex-wrap:wrap;padding:14px 10px;border-bottom:1px solid #2a2a2a;letter-spacing:1px">
-<a href="#today">TODAY'S PICKS</a><a href="previous.html">PREVIOUS RECORDS</a><a href="#how">HOW WE PICK</a><a href="terms.html">TERMS</a></nav>
+<nav>
+<button class="active" data-tab="home">Home</button>
+<button data-tab="today">Today&rsquo;s Picks</button>
+<button data-tab="previous">Previous Records</button>
+<button data-tab="how">How We Pick</button>
+<button data-tab="terms">Terms</button>
+</nav>
 <main>
-<p class="lead">Football goal predictions, chosen on form and statistics — never on team names alone. Every pick is logged, win or lose, with scorelines, odds and units. No hype. No deleted losers.</p>
+<section id="home" class="active">
+<p class="lead">Football goal predictions, chosen on form and statistics — never on team names alone. Every pick is logged, win or lose. No hype. No deleted losers.</p>
 <div class="score">
 <div class="card"><b>13&ndash;11</b><small>Won &ndash; Lost</small></div>
 <div class="card"><b>54.2%</b><small>Strike rate</small></div>
 <div class="card"><b>-6.68</b><small>Units (1 per pick)</small></div>
 <div class="card"><b>-27.83%</b><small>ROI</small></div>
 </div>
-<h2 id="today">Today's Picks</h2>
-<p class="lead" style="text-align:left">Today's goal card is being prepared — every leg checked against form, home and away splits, team news and risk before publication. Goal predictions only: over/under, both teams to score, team goals.</p>
-<h2 id="previous">Previous Records</h2>
-<p class="lead" style="text-align:left">24 settled picks — 13 won, 11 lost, every one logged with scorelines, odds and units. <a href="previous.html">View the full previous records &rarr;</a></p>
-<h2 id="how">How We Pick</h2>
-<p class="lead" style="text-align:left">Statistics first: form, home and away splits, scoring and conceding records, team news. Every leg is risk-checked, including the short-priced ones. Only picks backed by the numbers are published, and every result stays on the record.</p>
-<p class="lead" style="text-align:left">Every leg is risk-checked, including the short-priced ones. Only picks backed by the numbers are published. Wins and losses stay on the record with scorelines, odds and units — nothing is deleted to make the record look better. Results are settled from real scores; unconfirmed matches stay pending rather than being guessed. Performance is tracked at 1 unit per pick, with strike rate and ROI shown even when ROI is negative.</p>
+</section>
+<section id="today">
+<h2>Today&rsquo;s Picks</h2>
+<p class="lead">Today&rsquo;s goal card is being prepared — every leg checked against form, home and away splits, team news and risk before publication.</p>
+</section>
+<section id="previous">
+<h2>Previous Records</h2>
+<p class="lead">24 settled picks, every one logged with scorelines, odds and units.</p>
+<p class="center"><a class="btn" href="previous.html">View Previous Records</a></p>
+</section>
+<section id="how">
+<h2>How We Pick</h2>
+<p class="lead">Statistics first: form, home and away splits, scoring and conceding records, team news. Every leg is risk-checked, including the short-priced ones. Only picks backed by the numbers are published. Wins and losses stay on the record — nothing is deleted to make it look better. Results are settled from real scores, never guessed.</p>
+</section>
+<section id="terms">
+<h2>Terms</h2>
+<p class="lead">Predictions are opinions, not guarantees and not financial advice. 18+ only. Einstein Football Tips does not take bets or payments and is not a bookmaker.</p>
+<p class="center"><a class="btn" href="terms.html">Read Terms &amp; Conditions</a></p>
+</section>
 </main>
-<footer>Predictions are opinions, not guarantees and not financial advice. Einstein Football Tips does not take bets or payments and is not a bookmaker. Never bet money you cannot afford to lose.<br>
-<a href="terms.html">Terms &amp; Conditions</a> &middot; <a href="terms.html#disclaimer">Disclaimer</a><br><a href="https://www.instagram.com/badboy_einstein/" target="_blank" rel="noopener">Contact: Instagram @badboy_einstein</a></footer>
+<footer>
+<strong style="color:#f2c200">Disclaimer:</strong> 18+ only. Predictions are opinions based on form and statistics — not guarantees, not financial advice, and not a promise of profit. Never bet money you cannot afford to lose.<br>
+<em>Affiliate disclosure: no bookmaker links are live yet. If affiliate links are added later, they will be labelled as ads.</em><br>
+<a href="terms.html">Terms &amp; Conditions</a> &middot; <a href="https://www.instagram.com/badboy_einstein/" target="_blank" rel="noopener">Contact: Instagram @badboy_einstein</a>
+</footer>
+<script>
+document.querySelectorAll('nav button').forEach(function(b){b.addEventListener('click',function(){
+document.querySelectorAll('nav button').forEach(function(x){x.classList.remove('active')});
+document.querySelectorAll('section').forEach(function(x){x.classList.remove('active')});
+b.classList.add('active');document.getElementById(b.dataset.tab).classList.add('active');});});
+</script>
 </body></html>

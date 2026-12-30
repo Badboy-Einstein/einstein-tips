@@ -1,8 +1,8 @@
-# Einstein Tips
+# Einstein Football Tips
 
 Football predictions with an honest, fully logged results record — every pick shown, win or lose.
 
-**18+ only. Predictions are opinions based on form and statistics, not guarantees and not financial advice. Never bet money you cannot afford to lose. Einstein Tips does not take bets or payments and is not a bookmaker.**
+**18+ only. Predictions are opinions based on form and statistics, not guarantees and not financial advice. Never bet money you cannot afford to lose. Einstein Football Tips does not take bets or payments and is not a bookmaker.**
 
 ## Live site
 

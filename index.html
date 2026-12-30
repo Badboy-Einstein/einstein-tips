@@ -36,12 +36,11 @@ section.active{display:block}
 h2{font-family:Georgia,"Times New Roman",serif;color:var(--gold);font-size:23px;text-align:center;margin:34px 0 6px}
 .sub{text-align:center;color:var(--gold-soft);margin:0 0 14px;font-size:14.5px}
 /* Scoreboard */
-.score{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;max-width:720px;margin:22px auto 4px}
+.score{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;max-width:440px;margin:22px auto 4px}
 .card{background:var(--panel);border:1px solid rgba(242,194,0,.55);border-radius:12px;padding:14px 8px 12px;text-align:center;transition:transform .25s,box-shadow .25s}
 .card:hover{transform:translateY(-3px);box-shadow:0 10px 26px rgba(242,194,0,.16)}
 .card b{display:block;font-family:Georgia,"Times New Roman",serif;font-size:27px;line-height:1.15;color:var(--gold)}
 .card small{display:block;margin-top:4px;font-size:10.5px;letter-spacing:1.8px;text-transform:uppercase;color:var(--gold-soft)}
-@media (max-width:560px){.score{grid-template-columns:repeat(2,1fr)}}
 /* Results table — fits phone width, no sideways scroll */
 .table-wrap{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#101010}
 table{width:100%;table-layout:fixed;border-collapse:collapse;font-size:13.5px}
@@ -84,8 +83,6 @@ footer p{max-width:720px;margin:0 auto 8px}
 <div class="score">
 <div class="card"><b>13&ndash;11</b><small>Won &ndash; Lost</small></div>
 <div class="card"><b>54.2%</b><small>Strike rate</small></div>
-<div class="card"><b>-6.68</b><small>Units (1 per pick)</small></div>
-<div class="card"><b>-27.83%</b><small>ROI</small></div>
 </div>
 <h2>Yesterday&rsquo;s Results</h2>
 <p class="sub">29 December 2026 &middot; 6 won, 6 lost</p>

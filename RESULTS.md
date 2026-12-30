@@ -2,7 +2,22 @@
 
 Every settled pick, win or lose. 1 unit staked per pick.
 
-**Overall: 24 picks — 13 won, 11 lost (54.2%), -6.68 units, -27.83% ROI.**
+**Overall: 34 picks — 22 won, 12 lost (64.7%), -5.15 units, -15.15% ROI.**
+
+## 30 December 2026 — 9 won, 1 lost
+
+| Result | Match | Prediction | Odds | Score | Units |
+|---|---|---|---:|---|---:|
+| ✓ | Newcastle vs Nottingham Forest | Over 1.5 goals | 1.21 | 2–2 | +0.21 |
+| ✓ | Coventry City vs Brentford | Over 1.5 goals | 1.17 | 1–3 | +0.17 |
+| ✓ | Fulham vs Arsenal | Over 1.5 goals | 1.26 | 1–2 | +0.26 |
+| ✓ | Man Utd vs Sunderland | Over 1.5 goals | 1.20 | 2–0 | +0.20 |
+| ✓ | Crystal Palace vs Bournemouth | Over 1.5 goals | 1.22 | 0–2 | +0.22 |
+| ✓ | Rangers vs Dundee | Rangers Over 1.5 team goals | 1.17 | 3–0 | +0.17 |
+| ✗ | St Johnstone vs Hearts | Hearts Over 1.5 team goals | 1.50 | 0–0 | -1.00 |
+| ✓ | Dundee United vs Celtic | Celtic Over 1.5 team goals | 1.37 | 1–2 | +0.37 |
+| ✓ | Aston Villa vs Liverpool | Aston Villa Over 0.5 team goals | 1.17 | 2–2 | +0.17 |
+| ✓ | Ipswich Town vs Chelsea | Chelsea Over 1.5 team goals | 1.76 | 0–2 | +0.76 |
 
 ## 29 December 2026 — 6 won, 6 lost
 

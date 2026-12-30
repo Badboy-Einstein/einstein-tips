@@ -12,11 +12,25 @@ html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--ink);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.55}
 a{color:var(--gold)}
 /* Header — compact */
-header{text-align:center;padding:20px 16px 14px}
-.badge{display:inline-block;border:1px solid var(--gold);color:var(--gold);border-radius:999px;padding:2px 11px;font-size:11px;font-weight:700;letter-spacing:2.5px}
-h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(27px,7.5vw,42px);line-height:1.12;letter-spacing:.5px;color:#fff;margin:10px 0 5px;animation:rise .7s ease both,glow 4s ease-in-out infinite}
-h1 span{color:var(--gold)}
-.tag{font-family:Georgia,"Times New Roman",serif;font-style:italic;color:var(--gold-soft);font-size:clamp(15px,4vw,18px);margin:0}
+header{max-width:880px;margin:0 auto;padding:22px 16px 16px}
+.masthead{display:flex;align-items:center;justify-content:space-between;gap:12px}
+h1{font-style:italic;font-weight:900;font-size:clamp(24px,6.2vw,40px);line-height:1.1;letter-spacing:.2px;color:#fff;margin:0;animation:rise .7s ease both}
+h1 .tips{background:var(--gold);color:var(--ink);padding:1px 8px 2px;display:inline-block}
+.badge18{flex:0 0 auto;width:52px;height:52px;border:3px solid var(--gold);border-radius:50%;color:var(--gold);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:17px}
+.tag{color:#cfc9b8;font-size:clamp(15px,4vw,18px);margin:12px 0 0;max-width:640px}
+.hero{position:relative;overflow:hidden;border:1px solid var(--line);border-radius:14px;padding:28px 22px;margin:8px 0 4px;background:repeating-linear-gradient(115deg,#121212 0 34px,#191711 34px 68px);animation:rise .7s ease both}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(242,194,0,.10) 50%,transparent 70%);background-size:220% 100%;animation:sheen 5s ease-in-out infinite;pointer-events:none}
+@keyframes sheen{0%{background-position:120% 0}100%{background-position:-120% 0}}
+.eyebrow{color:var(--gold);font-weight:800;letter-spacing:3px;font-size:13px;margin:0 0 12px}
+.hero h2{font-style:italic;font-weight:900;text-align:left;color:#fff;font-size:clamp(36px,9vw,58px);line-height:1.02;margin:0 0 16px;font-family:inherit}
+.hero h2 span{color:var(--gold);display:block}
+.hero p:last-child{color:#ddd6c2;font-size:16.5px;max-width:640px;margin:0;position:relative;z-index:1}
+.how-title{font-style:italic;font-weight:900;color:#fff;text-align:left;font-size:clamp(26px,6.5vw,38px);line-height:1.1;font-family:inherit}
+.points{max-width:680px;margin:18px auto 0;display:grid;gap:22px}
+.point{display:flex;gap:14px;align-items:flex-start}
+.point .num{color:var(--gold);font-style:italic;font-weight:900;font-size:30px;line-height:1;flex:0 0 auto}
+.point p{margin:0;color:#cfc9b8;font-size:16.5px}
+.point strong{color:#fff}
 /* Ticker */
 .ticker{background:var(--gold);color:var(--ink);overflow:hidden;white-space:nowrap;font-weight:700;font-size:12.5px;letter-spacing:1.2px;padding:7px 0}
 .ticker-track{display:inline-block;animation:tickerMove 26s linear infinite;will-change:transform}
@@ -77,9 +91,8 @@ footer p{max-width:720px;margin:0 auto 8px}
 </head>
 <body>
 <header>
-<span class="badge">18+ ONLY</span>
-<h1>EINSTEIN<br><span>FOOTBALL TIPS</span></h1>
-<p class="tag">Considered picks. An honest record.</p>
+<div class="masthead"><h1>EINSTEIN FOOTBALL <span class="tips">TIPS</span></h1><span class="badge18" aria-label="18 plus only">18+</span></div>
+<p class="tag">Football goal predictions only — over/under, both teams to score, team goals.</p>
 </header>
 <div class="ticker" aria-hidden="true"><div class="ticker-track"><span>GOAL PREDICTIONS ONLY &middot; OVER / UNDER &middot; BOTH TEAMS TO SCORE &middot; TEAM GOALS &middot; CONSIDERED PICKS. AN HONEST RECORD. &middot;</span><span>GOAL PREDICTIONS ONLY &middot; OVER / UNDER &middot; BOTH TEAMS TO SCORE &middot; TEAM GOALS &middot; CONSIDERED PICKS. AN HONEST RECORD. &middot;</span></div></div>
 <nav>
@@ -90,7 +103,7 @@ footer p{max-width:720px;margin:0 auto 8px}
 </nav>
 <main>
 <section id="home" class="active">
-<p class="lead">Football goal predictions, chosen on form and statistics — never on team names alone. Every pick is logged, win or lose. No hype. No deleted losers.</p>
+<div class="hero"><p class="eyebrow">GOAL PREDICTIONS ONLY</p><h2>CONSIDERED PICKS.<span>AN HONEST RECORD.</span></h2><p>Einstein Football Tips concerns itself with one thing: football goals. Over and under lines, both teams to score, and team goals — never the match result. Each selection is weighed against scoring and conceding form, and the case against it is stated plainly before kickoff. There are no certainties in football, and none are promised here.</p></div>
 <div class="score">
 <div class="card"><b>22&ndash;12</b><small>Won &ndash; Lost</small></div>
 <div class="card"><b>64.7%</b><small>Strike rate</small></div>
@@ -123,11 +136,12 @@ footer p{max-width:720px;margin:0 auto 8px}
 <p class="pick-note">Predictions are opinions based on form and statistics — not guarantees. Never bet money you cannot afford to lose.</p>
 </section>
 <section id="how">
-<h2>How We Pick</h2>
-<div class="prose">
-<p>Statistics first: form, home and away splits, scoring and conceding records, and team news are checked before any pick is made. Team names alone never decide a pick.</p>
-<p>Every leg is risk-checked, including the short-priced ones — a low price is not proof. Only picks backed by the numbers are published.</p>
-<p>Wins and losses stay on the record with scorelines, odds and units. Nothing is deleted to make the record look better, and results are settled from real scores, never guessed.</p>
+<h2 class="how-title">HOW A PICK EARNS ITS PLACE</h2>
+<div class="points">
+<div class="point"><span class="num">1.</span><p><strong>Goals, and goals alone.</strong> Over and under lines, both teams to score, team goals — never the result. Results turn on a moment; scoring patterns endure.</p></div>
+<div class="point"><span class="num">2.</span><p><strong>Scoring form, examined.</strong> Goals scored and conceded, home and away, clean sheets and blanks — the evidence behind every line.</p></div>
+<div class="point"><span class="num">3.</span><p><strong>The risk, stated plainly.</strong> What could undo a selection is written beside it before kickoff. Where the risk outweighs the price, the selection is not published.</p></div>
+<div class="point"><span class="num">4.</span><p><strong>Every result, on record.</strong> Won, lost or void, the ledger records each selection at the odds taken. Judge this site on its full record, not on selected winners.</p></div>
 </div>
 </section>
 <section id="terms">
